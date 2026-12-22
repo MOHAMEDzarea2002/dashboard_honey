@@ -30,6 +30,7 @@ export default function LastOrders() {
             <th className="hidden lg:table-cell">الطلبات</th>
             <th>أسم العميل</th>
             <th>الهاتف</th>
+            <th>رقم الطلب</th>
           </tr>
         </thead>
         {/* tbody */}
@@ -46,6 +47,7 @@ export default function LastOrders() {
                 <td className="hidden lg:table-cell">{order?.order}</td>
                 <td>{order?.name}</td>
                 <td>{order?.phone}</td>
+                <td>{order?.orderNumber != null ? `#${order.orderNumber}` : '-'}</td>
               </tr>
             ))}
         </tbody>
